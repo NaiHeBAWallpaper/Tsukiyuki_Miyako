@@ -43,7 +43,8 @@ const subtitleLocales = {
 	Chinese: 'zh-Hans',
 	TraditionalChinese: 'zh-Hant',
 	Japanese: 'ja',
-	Korean: 'ko'
+	Korean: 'ko',
+	Thai: 'th'
 };
 
 const CHARACTER = 'Miyako';
@@ -63,11 +64,11 @@ const AUDIO_DETAIL = [
 			],
 			English: [
 				"How pretty...",
-				"The sky is so beautiful at night. I almost forgot we were on a mission."
+				"The night view is so beautiful. I almost forgot we were on a mission."
 			],
 			Chinese: [
-				"好美……",
-				"夜景太过于漂亮了，以至于差点就把本来的目的给忘记了"
+				"真美啊……",
+				"这里的夜景太美了，我，差点就忘记了自己的目的。"
 			],
 			TraditionalChinese: [
 				"真漂亮……",
@@ -76,20 +77,22 @@ const AUDIO_DETAIL = [
 			Korean: [
 				"예뻐라…",
 				"야경이 너무 아름다워서 하마터면 목적을 잊어버릴 뻔했네요."
-			]
+			],
+			Thai: ["สวยจังเลย...","วิวตอนกลางคืนสวยมาก จนฉันเกือบจะลืม... เรื่องภารกิจไปเลยค่ะ"]
 		}
 	},
 	{
 		dialog: {
 			Japanese: ["ふふっ、作戦中に油断なんてダメなのですけど……。"],
-			English: ["Heehee, don't tell the others I let my guard down during a mission."],
-			Chinese: ["诶嘿嘿，虽然说这在作战中是不被允许的……。"],
+			English: ["Heehee, I shouldn't be letting my guard down during a mission."],
+			Chinese: ["呵呵，作战的时候可千万不能掉以轻心……"],
 			TraditionalChinese: [
 				"呵呵，在作戰中分心什麼的可是大忌啊……"
 			],
 			Korean: [
 				"후후, 작전 중의 방심은 금물입니다만…."
-			]
+			],
+			Thai: ["ฮิฮิ... ถึงการเผลอลืมตัว ระหว่างปฏิบัติภารกิจ... จะเป็นสิ่งที่ไม่ควรทำก็ตาม..."]
 		}
 	},
 	{
@@ -103,34 +106,35 @@ const AUDIO_DETAIL = [
 			English: [
 				"Well, um... This is out of nowhere, but, Sensei...",
 				"Umm... Thank you for...always being there.",
-				"If you hadn't been...The RABBIT Squad would never have come this far.", 
+				"If you hadn't been... I...and the rest of the RABBIT Squad would never have come this far.", 
 				"So, from now on, if you're okay with it...please..."
 			],
 			Chinese: [
-				"……那个……虽然有点突然，老师…….",
-				"呃……谢谢您一直陪伴在我们身边。",
-				"如果没有老师的话……我和RABBIT小队也就不会成长至今……",
-				"所以这次，如果可以的话，那个——"
+				"啊……虽然很突然，不过……",
+				"怎么说呢……谢谢您一直陪着我。老师。",
+				"如果没有老师的话……我，还有RABBIT小队，都不可能成长到现在的地步。",
+				"所以下次，如果可以的话……"
 			],
 			TraditionalChinese: [
 				"……那個，……雖然很突然，但是老師……",
 				"就是……謝謝你總是和我們在一起。",
-				"如果沒有老師的話……我和RABBIT小隊也就不會成長至今……",
+				"如果老師不在的話……不管是我，還是RABBIT小隊，我想都無法成長到現在的程度。",
 				"所以下次，如果你願意的話，那個──"
 			],
 			Korean: [
 				"아, 저… 갑작스럽지만, 선생님…",
 				"그러니까… 언제나 함께해 주셔서 감사합니다.",
-				"네가 없었다면... 래비트 스쿼드는 이 정도까지 올 수 없었어.",
+				"선생님이 계시지 않았더라면 저도, RABBIT 소대도 이만큼 성장하지 못했을 거예요.",
 				"그러니 다음에, 괜찮으시다면 꼭……"
-			]
+			],
+			Thai: ["อา... คือฉัน...ถึงจะกะทันหัน ไปสักหน่อยนะคะแต่ว่า...  คุณครู...","คือว่า... คุณครู... คอยอยู่กับฉันเสมอ... ขอบคุณนะคะ","ถ้าเกิดว่า... ไม่มีคุณครูละก็... ทั้งฉันและกองทหาร RABBIT... คงพัฒนามาถึงขั้นนี้ ไม่ได้หรอกค่ะ","เพราะงั้นคราวหน้า... ถ้าคุณครูไม่ว่าอะไร... ก็ขอให้.."]
 		}
 	},
 	{
 		dialog: {
 			Japanese: [
 				"……？連絡が……", 
-				"なるほど、ここから500mの地点に……", 
+				"なるほど、ここから500ｍの地点に……", 
 				"はい。すぐに突入の準備を、とのことです。",
 				"先生、ラペルリングとハーネスを装着してください。"
 			],
@@ -141,10 +145,10 @@ const AUDIO_DETAIL = [
 				"Sensei, please put on your rappel ring and harness."
 			],
 			Chinese: [
-				"……啊，有联络来了……",
-				"原来如此，是这里五百米开外的地点……",
-				"是的，也就是说得马上做好突击的准备工作。",
-				"老师，请装上垂降装备和安全绳。"
+				"嗯……？收到呼叫……",
+				"嗯，了解……前方500米处……",
+				"嗯，前方通讯让我们做好突击准备。",
+				"老师，请佩戴好绳索和背带。"
 			],
 			TraditionalChinese: [
 				"……？有聯絡……",
@@ -157,20 +161,22 @@ const AUDIO_DETAIL = [
 				"그렇군요… 앞으로 500m 지점에…",
 				"네, 곧 돌입 준비하라는 연락이네요.",
 				"선생님, 레펠 링과 하네스를 착용해주세요."
-			]
+			],
+			Thai: ["เอ๊ะ...? มีสายเข้า...","อย่างนั้นเหรอคะ จากตรงนี้อีก 500 เมตร...","ค่ะ มีสายแจ้งเตือนเข้ามา ให้เตรียมพร้อมสำหรับปฏิบัติการค่ะ","คุณครูคะ กรุณาสวมสายรัด... และเข็มขัดโรยตัวด้วยค่ะ"]
 		}
 	},
 	{
 		dialog: {
 			Japanese: ["え？使い方がわからない……ですか？そ、そうでしたか……。"],
 			English: ["Huh? You don't know how to? I...see..."],
-			Chinese: ["诶？不知道该怎么弄……？这，这样啊……。"],
+			Chinese: ["啊？您不会用吗……？这，这样啊……"],
 			TraditionalChinese: [
 				"咦？不知道怎麼使用……是嗎？這，這樣啊……"
 			],
 			Korean: [
 				"네? 사용법을 모르신다고요…? 그, 그렇군요…"
-			]
+			],
+			Thai: ["คะ...? ไม่รู้วิธีใช้งานงั้นเหรอคะ...? งะ... งั้นเหรอคะ..."]
 		}
 	},
 	{
@@ -181,12 +187,12 @@ const AUDIO_DETAIL = [
 
 			],
 			English: [
-				"That's okay. Then, please wait for me. I'll handle this and come back to you.",
+				"That's okay. Then, please wait here. I'll finish and come back to you soon.",
 				"And when I do... Let's take in this view, together."
 			],
 			Chinese: [
-				"没关系的，那就请您在这里稍等一会。我很快就会回来的。",
-				"然后和老师一起慢慢地欣赏这片夜景。"
+				"没关系。请在这里稍等一下。我完成任务后马上就回来。",
+				"等我回来，我想和老师一起欣赏这片夜景。"
 			],
 			TraditionalChinese: [
 				"……沒關係。那麼請在這裡稍等一會。我會盡快結束任務，趕快回來的。",
@@ -195,7 +201,8 @@ const AUDIO_DETAIL = [
 			Korean: [
 				"괜찮습니다. 그럼 여기서 기다려 주세요. 금방 마치고 돌아오겠습니다.",
 				"돌아와서 다시 선생님과 함께, 천천히 이 야경을 보고 싶어요."
-			]
+			],
+			Thai: ["ไม่เป็นไรค่ะ งั้นรบกวนรออยู่ที่นี่นะคะ ฉันจะรีบจัดการให้เสร็จ แล้วรีบกลับมาค่ะ","พอกลับมาแล้ว ฉันอยากจะ นั่งชมวิวสวยๆ แบบนี้ พร้อมกับคุณครูอีกค่ะ"]
 		}
 	}
 ];
@@ -307,7 +314,7 @@ function playVoiceline() {
 			track.play().catch(finish);
 
 			if (dialogBox) {
-				textbox.textContent = dialog[window.selectedLanguage][index];
+				textbox.textContent = getSubtitleText(dialog, window.selectedLanguage, index);
 				textbox.style.opacity = 1;
 			}
 		},
@@ -477,6 +484,16 @@ function setMouse(event) {
 	return { x: ax - canvas.width * positionX, y: ay - canvas.height * positionY };
 }
 
+function getSubtitleText(dialog, language, index) {
+	let text = dialog?.[language]?.[index];
+	if (text == null && language === 'Thai') {
+		language = 'English';
+		text = dialog?.[language]?.[index];
+	}
+	textbox.lang = subtitleLocales[language];
+	return text ?? "";
+}
+
 function updateSubtitleLanguage() {
 	let language = subtitleLanguagePreference;
 	if (language === 'auto') {
@@ -490,6 +507,8 @@ function updateSubtitleLanguage() {
 			language = 'Japanese';
 		} else if (primary === 'ko' || primary === 'korean' || primary === 'koreana') {
 			language = 'Korean';
+		} else if (primary === 'th' || primary === 'thai') {
+			language = 'Thai';
 		} else {
 			language = 'English';
 		}
@@ -499,7 +518,7 @@ function updateSubtitleLanguage() {
 	window.selectedLanguage = language;
 	textbox.lang = subtitleLocales[language];
 	const clip = currentTracks.at(-1);
-	if (dialogBox && clip) textbox.textContent = clip.dialog[language][clip.index];
+	if (dialogBox && clip) textbox.textContent = getSubtitleText(clip.dialog, language, clip.index);
 }
 
 function init() {
