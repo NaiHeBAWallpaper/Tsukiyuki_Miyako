@@ -1,3 +1,5 @@
+![Tsukiyuki Miyako wallpaper preview](assets/loading.jpg)
+
 # Tsukiyuki Miyako
 
 A Blue Archive web wallpaper for Wallpaper Engine.
